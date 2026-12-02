@@ -16,6 +16,9 @@ jobs:
      - name: Fetching Data from Running servers and Added scripts
        run: cat server.yml
 
+     - name: Start a script
+       run: bash server2.sh
+
   
 
 
