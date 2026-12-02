@@ -1,0 +1,15 @@
+servers:
+  - name: web-server-01
+    ip: 192.168.1.10
+    port: 8080
+
+  - name: web-server-02
+    ip: 192.168.1.11
+    port: 8080
+
+database:
+  host: db.example.com
+  name: employee_db
+  credentials:
+    user: admin
+    password: secret123
