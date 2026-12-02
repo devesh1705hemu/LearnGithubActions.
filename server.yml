@@ -8,13 +8,13 @@ servers:
     ip: 192.168.1.11
     port: 8080
 
-   startup_script: |
+startup_script: |
       #!/bin/bash
       echo " Starting server....."
       sudo systemctl start nginx
       echo "Nginx start successfully"
       
-  startup_message: >
+startup_message: >
     This server is configured to run
     a startup script that starts
     the Nginx web server
