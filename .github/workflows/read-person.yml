@@ -1,4 +1,4 @@
-name: Collecting Details
+name: Collecting Detail
 
 on:
   workflow_dispatch:
