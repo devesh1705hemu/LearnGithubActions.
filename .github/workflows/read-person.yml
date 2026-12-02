@@ -10,14 +10,18 @@ jobs:
      - name: Checkout repository
        uses: actions/checkout@v7
 
+     - name: Run yamllint
+       run: |
+          pip install yamllint
+          yamllint .
+
      - name: show person details
        run: cat person.yml
        
      - name: Fetching Data from Running servers and Added scripts
        run: cat server.yml
 
-     - name: Start a script
-       run: bash server2.sh
+     
 
   
 
