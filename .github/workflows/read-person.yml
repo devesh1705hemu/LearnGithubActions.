@@ -12,6 +12,9 @@ jobs:
 
      - name: show person details
        run: cat person.yml
+       
+     - name: Fetching Data from  Running servers
+       run: cat server.yml
 
   
 
