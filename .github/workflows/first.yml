@@ -1,0 +1,21 @@
+name: Collecting Details
+
+on:
+  workflow_dispatch:
+
+jobs:
+  collect-details:
+   runs-on: ubuntu-latest
+   steps:
+     - name: Checkout repository
+       uses: actions/checkout@v7
+
+     - name: show person details
+       uses: cat person.yml
+
+  
+
+
+
+
+ 
